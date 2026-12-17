@@ -1,7 +1,6 @@
 """Worst advice actually followed: one-line entry.
 
-Scaffold revision, holding the first finalist. The five
-finalists were picked
+Revision 1 of 5: cc everyone. The five finalists were picked
 from a 20-candidate pool across four premise clusters; the
 champion is committed last. Writes the line to entry.txt under
 MAKEFUN_OUTPUT_DIR (default /output) and prints it.
