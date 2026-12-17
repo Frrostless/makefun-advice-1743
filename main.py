@@ -1,6 +1,6 @@
 """Worst advice actually followed: one-line entry.
 
-Revision 1 of 5: cc everyone. The five finalists were picked
+Revision 2 of 5: play through it. The five finalists were picked
 from a 20-candidate pool across four premise clusters; the
 champion is committed last. Writes the line to entry.txt under
 MAKEFUN_OUTPUT_DIR (default /output) and prints it.
@@ -9,9 +9,9 @@ MAKEFUN_OUTPUT_DIR (default /output) and prints it.
 import os
 
 LINE = (
-    "Priya at work said 'cc everyone so there's a record,' so I "
-    "cc'd 214 people on a typo fix. HR replied-all. There is a "
-    "record now."
+    "Coach Miller said 'play through it,' so I finished the game "
+    "on a torn ACL. We won by 2. The surgery cost me the next 11 "
+    "months."
 )
 
 
