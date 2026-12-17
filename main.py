@@ -1,6 +1,6 @@
 """Worst advice actually followed: one-line entry.
 
-Revision 3 of 5: always lowball first. The five finalists were
+Revision 4 of 5: never go to bed angry. The five finalists were
 picked
 from a 20-candidate pool across four premise clusters; the
 champion is committed last. Writes the line to entry.txt under
@@ -10,9 +10,9 @@ MAKEFUN_OUTPUT_DIR (default /output) and prints it.
 import os
 
 LINE = (
-    "My brother Sam said 'always lowball first,' so I offered "
-    "$180,000 on a $185,000 house. Someone else paid $186,000. I "
-    "rent two streets away."
+    "Mom said 'never go to bed angry,' so we argued until 4:10 "
+    "a.m. and both missed our 7 a.m. flights. We were furious, "
+    "but awake for it."
 )
 
 
